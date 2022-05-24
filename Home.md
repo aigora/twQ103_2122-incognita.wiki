@@ -1,5 +1,7 @@
 # INCÓGNITA
-// Insertar logotipo del programa.
+
+![Logotipo Incognita](https://user-images.githubusercontent.com/101046224/170023929-f94fd243-1e33-4205-a05b-69e0108ddc24.png)
+
 ### ****¡Bienvenidos a la Wiki del proyecto Incógnita!****
 En esta pagina podrás encontrar toda la información necesaria para comenzar a utilizar el programa adecuadamente.
 
@@ -36,6 +38,8 @@ Nada más compilar el programa, se te mostrará ante ti un menú con 4 opciones 
 
 ## Diagrama de flujo.
 
+![Diagrama Incognita](https://user-images.githubusercontent.com/101046224/170024009-39c12785-105c-4c29-b363-545e55a4b208.jpeg)
+
 ***
 
 ## Comparativa con objetivos del trabajo y conclusión final.
@@ -44,14 +48,14 @@ Veamos ahora, punto por punto, cada uno de los objetivos marcados al comienzo de
 ```
 Practicar la audacia, el uso de la lógica y el correcto uso de las herramientas otorgadas para lograr un determinado objetivo, en este caso, encontrar al asesino.
 ```
-Los valores que se querían demostrar que se obtenían mientras se iba completando el juego creo que queda reflejado a la hora de finalizar correctamente este. En ese momento, te das cuenta de la astucia que has debido de tener por el camino, sobre todo a la hora de recordar detalles que podían marcar un antes y un después. Además, el programa logra proporcionarte todas las herramientas necesarias que enlazan la propia historia y al final de esta quedan reflejada en la explicación final que existe una vez dado en el clavo con el nombre del asesino.
+_Los valores que se querían demostrar que se obtenían mientras se iba completando el juego creo que queda reflejado a la hora de finalizar correctamente este. En ese momento, te das cuenta de la astucia que has debido de tener por el camino, sobre todo a la hora de recordar detalles que podían marcar un antes y un después. Además, el programa logra proporcionarte todas las herramientas necesarias que enlazan la propia historia y al final de esta quedan reflejada en la explicación final que existe una vez dado en el clavo con el nombre del asesino._
 ```
 Competencia entre jugadores si se decide jugar 2.
 ```
-Más allá de reflejar una competencia sana entre dos jugadores, si se decidieran jugar 2 en vez de una única persona, también puedes capaz de demostrarte a ti mismo que lo puedes hacer mejor entre otros jugadores que ya han jugado previamente antes que tú. A la vez, te puedes retar a ti mismo para ser capaz de acabar el juego lo antes posible (ya sabiendo las respuestas de las preguntas) y obtener el máximo de puntuación en el menor tiempo posible, aunque tus otros intentos pasados quedarán reflejados en la tabla y no podrás actualizarlos.
+_Más allá de reflejar una competencia sana entre dos jugadores, si se decidieran jugar 2 en vez de una única persona, también puedes capaz de demostrarte a ti mismo que lo puedes hacer mejor entre otros jugadores que ya han jugado previamente antes que tú. A la vez, te puedes retar a ti mismo para ser capaz de acabar el juego lo antes posible (ya sabiendo las respuestas de las preguntas) y obtener el máximo de puntuación en el menor tiempo posible, aunque tus otros intentos pasados quedarán reflejados en la tabla y no podrás actualizarlos._
 ```
 En lenguaje C, destaca el uso de funciones, ficheros, vectores y manejos del propio lenguaje.
 ```
-Creo que ha sido uno de mis mayores avances, haber podido plasmar todas las ideas que tenía al inicio del proyecto y como he ido conectando la historia mediante el código. Me he llegado a sorprender a mi mismo por la capacidad en el uso de gran parte de elementos que posee el lenguaje C, aunque también me hubiera gustado haberme complicado un pelín más para añadir, quizás, dificultad al juego o la capacidad de retomar una partida donde se encontrase el jugador si se decidía salir de esta. Pero, aunque la versión final del proyecto no contemple estas características, estoy más que feliz con el resultado obtenido y espero que sea también de tu agrado jugarlo.
+_Creo que ha sido uno de mis mayores avances, haber podido plasmar todas las ideas que tenía al inicio del proyecto y como he ido conectando la historia mediante el código. Me he llegado a sorprender a mi mismo por la capacidad en el uso de gran parte de elementos que posee el lenguaje C, aunque también me hubiera gustado haberme complicado un pelín más para añadir, quizás, dificultad al juego o la capacidad de retomar una partida donde se encontrase el jugador si se decidía salir de esta. Pero, aunque la versión final del proyecto no contemple estas características, estoy más que feliz con el resultado obtenido y espero que sea también de tu agrado jugarlo._
 
 
