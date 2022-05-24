@@ -13,7 +13,7 @@ Incógnita es un proyecto realizado en lenguaje C basado en el famoso juego del 
 ***
 
 ## ¿Qué es lo que se puede realizar en Incógnita?
-Nada más compilar el programa, se te mostrará ante ti un menú con 4 opciones diferentes, en donde tendrás que elegir la opción que más le convenga a sus deseos. Las funciones principales del programa son:
+Nada mas compilar el programa, se te mostrará ante ti un menú con 4 opciones diferentes, en donde tendrás que elegir la opción que más le convenga a sus deseos. Las funciones principales de este menú y, por lo tanto, del programa, son:
 * ****Comenzar el juego.**** Para ello, deberás escribir la letra 'A'.
 > En el caso de comenzar el juego, se le comenzará narrando la historia inicial para recordarla en caso de no haber accionado previamente al tutorial. Se comenzará posteriormente con los distintos interrogatorios a toda la lista de sospechosos. Irán en orden, luego deberá recoger bien la información de todos los interrogatorios puesto que no podrás regresar a ellos una vez acabado cada uno de ellos. Anote incluso los detalles más pequeños, quién sabe si serán de utilidad en el futuro.
 * ****Ver la tabla de puntuaciones.**** Para ello, deberás escribir la letra 'B'.
