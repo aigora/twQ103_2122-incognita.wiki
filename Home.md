@@ -27,7 +27,7 @@ Nada mas compilar el programa, se te mostrará ante ti un menú con 4 opciones d
 
 ## ¿Qué se necesita para jugar a Incógnita correctamente?
 
-- Lo primero, es cerciorarnos de que tenemos descargados correctamente el archivo, además del fichero extra para poder ver correctamente las puntuaciones. Este fichero tiene de nombre puntuaciones_incognita y debe ser del tipo .txt 
+- Lo primero, es cerciorarnos de que tenemos descargados correctamente el archivo como .c, además de tener a nuestra disposición el fichero extra para poder ver correctamente las puntuaciones. Este fichero tiene de nombre puntuaciones_incognita y debe ser del tipo .txt 
 
 
 - Una vez de habernos asegurado de ello, debemos de tener un tiempo real asequible para poder disfrutar de la experiencia al completo y lograr jugarlo hasta completarlo. Para ello, que no se nos olvide coger nuevamente lápiz y papel, puesto que será muy necesario a la hora de obtener nuestras preciadas pistas. 
