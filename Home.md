@@ -14,6 +14,7 @@ Incógnita es un proyecto realizado en lenguaje C basado en el famoso juego del 
 
 ## ¿Qué es lo que se puede realizar en Incógnita?
 Nada mas compilar el programa, se te mostrará ante ti un menú con 4 opciones diferentes, en donde tendrás que elegir la opción que más le convenga a sus deseos. Las funciones principales de este menú y, por lo tanto, del programa, son:
+
 * ****Comenzar el juego.**** Para ello, deberás escribir la letra 'A'.
 > En el caso de comenzar el juego, se le comenzará narrando la historia inicial para recordarla en caso de no haber accionado previamente al tutorial. Se comenzará posteriormente con los distintos interrogatorios a toda la lista de sospechosos. Irán en orden, luego deberá recoger bien la información de todos los interrogatorios puesto que no podrás regresar a ellos una vez acabado cada uno de ellos. Anote incluso los detalles más pequeños, quién sabe si serán de utilidad en el futuro.
 * ****Ver la tabla de puntuaciones.**** Para ello, deberás escribir la letra 'B'.
@@ -21,7 +22,8 @@ Nada mas compilar el programa, se te mostrará ante ti un menú con 4 opciones d
 * ****Iniciar el tutorial.**** Para ello, deberás escribir la letra 'C'.
 > El tutorial te explicará la historia inicial, la causa de la muerte de nuestra víctima e información que puede ser útil para crear un primer boceto del panorama. También te explicará la metodología de resolución de los problemas que se le plantea, además de indicarte qué se debe utilizar (ya le adelantamos que lápiz y papel) para completar el juego.
 * ****Salir del programa.**** Para ello, deberás escribir la letra 'D'.
-// Insertar pantallazo del menú.
+
+![Captura - Menú](https://user-images.githubusercontent.com/101046224/170240588-52b7054d-de3f-4984-bba3-46b5e7fb9ff3.PNG)
 
 ***
 
@@ -57,5 +59,11 @@ _Más allá de reflejar una competencia sana entre dos jugadores, si se decidier
 En lenguaje C, destaca el uso de funciones, ficheros, vectores y manejos del propio lenguaje.
 ```
 _Creo que ha sido uno de mis mayores avances, haber podido plasmar todas las ideas que tenía al inicio del proyecto y como he ido conectando la historia mediante el código. Me he llegado a sorprender a mi mismo por la capacidad en el uso de gran parte de elementos que posee el lenguaje C, aunque también me hubiera gustado haberme complicado un pelín más para añadir, quizás, dificultad al juego o la capacidad de retomar una partida donde se encontrase el jugador si se decidía salir de esta. Pero, aunque la versión final del proyecto no contemple estas características, estoy más que feliz con el resultado obtenido y espero que sea también de tu agrado jugarlo._
+
+***
+
+### Espero que te haya sido de utilidad la información proporcionada. ¡Disfruta del juego!
+
+![Captura - Saliendo del juego](https://user-images.githubusercontent.com/101046224/170241208-0efb57d8-3abe-48b1-b0b6-82aeb4c679cf.PNG)
 
 
