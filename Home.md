@@ -38,6 +38,56 @@ Nada mas compilar el programa, se te mostrará ante ti un menú con 4 opciones d
 
 ***
 
+## Explicación del código.
+* **Comienzo del turno**. Al comienzo de cada turno, se inicializa una variable de tipo clock_t incluida en la librería time.h. Para ello, utilizamos el método start_time() que llama al método clock() definido en la propia librería. Devolverá una variable de tipo double que almacena el tiempo en el cual se ha iniciado el contador de tiempo.
+```
+#include <time.h>
+
+double start_time(){
+        clock_t begin = clock();
+	return begin;
+}
+```
+* **Validación de la respuestas**. El programa recibe por consola la respuesta del jugador y esta se enviará a un método (función) que contiene un switch-case que compara la respuesta introducida con la correcta (según el numero de interrogatorio en el que se encuentre el jugador) y devuelve 1 si son iguales, condición necesaria para proceder. 
+
+```
+printf("\n\nRespuesta del jugador: ");
+scanf(" %[^\n]s", &respuesta);
+respuesta_correcta = validar_respuesta(jugadores[i].interrogatorio_actual, respuesta);
+```
+Si la respuesta fuera incorrecta, se cede el turno al siguiente jugador.
+* **Finalización del turno**. Utilizamos el método _end_time()_ que recibe la hora inicial y del mismo modo, como hemos procedido en el momento de inicializar el turno, se llama nuevamente al método _clock()_ que registra la hora local de la segunda llamada. Asi, se calcula la diferencia entre ambas horas dividido por la variable por defecto CLOCKS_PER_SEC (incluida en la libería time.h). La diferencia podría ser un decimal, pero redondeamos este valor al entero más próximo para proceder con el sistema de puntuación.
+```
+int end_time(double begin){
+	clock_t end = clock();
+	int time_spent = round((double)(end-begin)/CLOCKS_PER_SEC);
+	return time_spent;
+}
+```
+El dato obtenido correspondiente al tiempo invertido por cada turno o interrogatorio se suma y almacena en el atributo _int tiempo_total_ de la estructura _Jugador_ cuya finalidad es almacenar el tiempo total de cada jugador invertido en la partida. 
+```
+tiempo_final = end_time(hora_inicio);
+jugadores[i].tiempo_total += tiempo_final;
+```
+* **Finalización de partida**. Tras la validación de cada respuesta, comprobamos si es la última pregunta ha sido validada. Si fuera el caso, procedemos a llamar al método _rango_puntuacion()_ que recibe el tiempo total del jugador que ha finalizado y que mediante un switch-case devuelve una puntación determinada en función del rango al cual pertenece dicho tiempo. También, para acabar, con el método _guardar_en_fichero()_ se almacenan los datos de cada jugador en el fichero _puntuaciones_incognita.txt_ , los cuales son el nombre del jugador, el tiempo total invertido en la partida y su respectiva puntuación.
+```
+if(jugadores[i].interrogatorio_actual == 7){
+
+        jugadores[i].puntuacion = rango_puntuacion(jugadores[i].tiempo_total);
+        printf("\n -----> Puntuacion final: %d puntos.\n", jugadores[i].puntuacion);
+
+        guardar_en_fichero(jugadores[i].nombre, jugadores[i].tiempo_total, jugadores[i].puntuacion);
+
+        terminado++;
+
+        if(terminado == 1){
+             ganador = i;
+        }
+```
+Para finalizar, comprueba si los dos jugadores han terminado el juego, de modo que si esto no procede, incrementamos en 1 una variable denominada _terminado_ para únicamente mostrar las preguntas del jugador que queda por acabar. Nótese que se almacena el índice del jugador que gana.
+
+***
+
 ## Diagrama de flujo.
 
 ![Diagrama Incognita](https://user-images.githubusercontent.com/101046224/170024009-39c12785-105c-4c29-b363-545e55a4b208.jpeg)
